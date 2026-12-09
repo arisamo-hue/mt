@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | นางสาว อริสา มูลโชติ — ระบบสารสนเทศ มทร.อีสาน</title>
+
+  <!-- Google Fonts: Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <style>
+    /* =========================================================================
+       Design Tokens & Custom Pink/Rose Styling with Prompt Typography
+       ========================================================================= */
+    :root {
+      --rose-50: #fff5f8;
+      --rose-100: #ffe4ec;
+      --rose-200: #ffc2d4;
+      --rose-300: #ff94b6;
+      --rose-400: #f45d8e;
+      --rose-500: #e13972;
+      --rose-600: #c4235c;
+      --rose-700: #9e1849;
+      --ink-900: #2b1922;
+      --ink-700: #573b49;
+      --ink-500: #876677;
+      --surface-card: #ffffff;
+      --border-soft: #f7dce5;
+      --sidebar-width: 320px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Prompt', sans-serif;
+    }
+
+    body {
+      font-family: 'Prompt', sans-serif;
+      background: linear-gradient(160deg, var(--rose-50) 0%, #fff9fb 52%, var(--rose-100) 100%);
+      color: var(--ink-900);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Mobile Top Navbar */
+    .mobile-top-navbar {
+      background: rgba(255, 245, 248, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+      z-index: 1040;
+    }
+
+    /* Left Profile & Navigation Sidebar (Desktop) */
+    .profile-sidebar {
+      width: var(--sidebar-width);
+      min-height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: linear-gradient(180deg, #ffe9f0 0%, #fff3f7 55%, #ffffff 100%);
+      border-right: 1px solid var(--border-soft);
+      box-shadow: 8px 0 32px -12px rgba(225, 57, 114, 0.14);
+      z-index: 1020;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+    }
+
+    /* Mobile Offcanvas Sidebar */
+    .offcanvas-pink {
+      background: linear-gradient(180deg, #ffe9f0 0%, #fff7fa 60%, #ffffff 100%);
+      border-right: 1px solid var(--border-soft);
+      max-width: 85vw;
+      width: 320px;
+    }
+
+    /* Main Content Offset on Desktop */
+    .main-content-wrapper {
+      margin-left: var(--sidebar-width);
+      width: calc(100% - var(--sidebar-width));
+      min-height: 100vh;
+    }
+
+    @media (max-width: 991.98px) {
+      .main-content-wrapper {
+        margin-left: 0;
+        width: 100%;
+        padding-top: 4.5rem;
+      }
+    }
+
+    /* Avatar Styling */
+    .avatar-ring {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, var(--rose-400), var(--rose-200), var(--rose-500));
+      box-shadow: 0 10px 24px -6px rgba(225, 57, 114, 0.35);
+      margin: 0 auto;
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background-color: #ffffff;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .avatar-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Quick Info Chips Inside Sidebar */
+    .info-pill-box {
+      background-color: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-soft);
+      border-radius: 1rem;
+      padding: 0.85rem 0.95rem;
+    }
+
+    .info-label {
+      font-size: 0.75rem;
+      color: var(--ink-500);
+      font-weight: 500;
+    }
+
+    .info-value {
+      font-size: 0.88rem;
+      color: var(--ink-900);
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    /* Sidebar Navigation Links */
+    .side-nav .nav-link {
+      color: var(--ink-700);
+      font-weight: 500;
+      font-size: 0.92rem;
+      padding: 0.65rem 0.9rem;
+      border-radius: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .side-nav .nav-link i {
+      color: var(--rose-500);
+      font-size: 1rem;
+      transition: transform 0.2s ease;
+    }
+
+    .side-nav .nav-link:hover,
+    .side-nav .nav-link.active {
+      background-color: #ffffff;
+      color: var(--rose-600);
+      border-color: var(--rose-200);
+      box-shadow: 0 4px 14px -4px rgba(225, 57, 114, 0.18);
+      font-weight: 600;
+    }
+
+    .side-nav .nav-link:hover i,
+    .side-nav .nav-link.active i {
+      transform: translateX(2px);
+      color: var(--rose-600);
+    }
+
+    /* Section Cards & Header Styling */
+    .section-anchor {
+      scroll-margin-top: 2rem;
+    }
+
+    @media (max-width: 991.98px) {
+      .section-anchor {
+        scroll-margin-top: 5.25rem;
+      }
+    }
+
+    .resume-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 1.35rem;
+      box-shadow: 0 10px 30px -12px rgba(225, 57, 114, 0.09);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .resume-card:hover {
+      box-shadow: 0 14px 34px -10px rgba(225, 57, 114, 0.15);
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: var(--rose-100);
+      color: var(--rose-600);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--rose-200);
+    }
+
+    .section-heading {
+      font-weight: 700;
+      color: var(--ink-900);
+      letter-spacing: -0.01em;
+    }
+
+    .text-rose-accent {
+      color: var(--rose-600);
+    }
+
+    .text-muted-soft {
+      color: var(--ink-700);
+    }
+
+    /* Hero Banner Card */
+    .hero-rose-card {
+      background: linear-gradient(135deg, #fff0f5 0%, #ffffff 55%, #ffe6ef 100%);
+      border: 1px solid var(--rose-200);
+      border-radius: 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-rose-card::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(244, 93, 142, 0.14) 0%, rgba(244, 93, 142, 0) 70%);
+      top: -60px;
+      right: -60px;
+      pointer-events: none;
+    }
+
+    /* Buttons */
+    .btn-rose-primary {
+      background: linear-gradient(135deg, var(--rose-500), var(--rose-600));
+      color: #ffffff;
+      border: none;
+      border-radius: 0.85rem;
+      font-weight: 500;
+      padding: 0.6rem 1.2rem;
+      box-shadow: 0 6px 16px -4px rgba(225, 57, 114, 0.4);
+      transition: all 0.2s ease;
+    }
+
+    .btn-rose-primary:hover,
+    .btn-rose-primary:focus {
+      background: linear-gradient(135deg, var(--rose-600), var(--rose-700));
+      color: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px -4px rgba(196, 35, 92, 0.45);
+    }
+
+    .btn-rose-outline {
+      background-color: #ffffff;
+      color: var(--rose-600);
+      border: 1.5px solid var(--rose-200);
+      border-radius: 0.85rem;
+      font-weight: 500;
+      padding: 0.58rem 1.15rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-rose-outline:hover,
+    .btn-rose-outline:focus {
+      background-color: var(--rose-50);
+      border-color: var(--rose-400);
+      color: var(--rose-700);
+    }
+
+    /* Skill Progress Bars */
+    .progress-pink {
+      height: 0.55rem;
+      background-color: var(--rose-100);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-pink .progress-bar {
+      background: linear-gradient(90deg, var(--rose-400), var(--rose-600));
+      border-radius: 999px;
+    }
+
+    /* Soft Tag Pill */
+    .tag-pink {
+      background-color: var(--rose-50);
+      color: var(--rose-700);
+      border: 1px solid var(--rose-200);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.35rem 0.75rem;
+      border-radius: 0.65rem;
+      display: inline-block;
+    }
+
+    /* Placeholder Notice Badge */
+    .placeholder-badge {
+      background-color: #fff8eb;
+      color: #9a5b13;
+      border: 1px dashed #f3be73;
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 0.2rem 0.55rem;
+      border-radius: 0.5rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    /* Timeline Accent */
+    .timeline-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--rose-500);
+      box-shadow: 0 0 0 4px var(--rose-100);
+      flex-shrink: 0;
+      margin-top: 0.35rem;
+    }
+
+    /* Contact Card Items */
+    .contact-tile {
+      background-color: var(--rose-50);
+      border: 1px solid var(--border-soft);
+      border-radius: 1.1rem;
+      padding: 1rem 1.1rem;
+      height: 100%;
+      transition: all 0.2s ease;
+    }
+
+    .contact-tile:hover {
+      background-color: #ffffff;
+      border-color: var(--rose-300);
+      box-shadow: 0 8px 20px -8px rgba(225, 57, 114, 0.16);
+    }
+
+    .contact-icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 0.85rem;
+      background-color: var(--rose-100);
+      color: var(--rose-600);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    /* Print Styling */
+    @media print {
+      .mobile-top-navbar,
+      .offcanvas,
+      .no-print {
+        display: none !important;
+      }
+      .profile-sidebar {
+        position: static;
+        width: 100%;
+        min-height: auto;
+        box-shadow: none;
+        border: 1px solid var(--border-soft);
+        margin-bottom: 1.5rem;
+      }
+      .main-content-wrapper {
+        margin-left: 0;
+        width: 100%;
+      }
+      body {
+        background: #ffffff;
+      }
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#desktopSideNav" data-bs-offset="110" tabindex="0">
+
+  <!-- =======================================================================
+       Mobile Top Navbar (Visible on < lg screens)
+       ======================================================================= -->
+  <header class="mobile-top-navbar navbar d-lg-none fixed-top px-3 py-2">
+    <div class="container-fluid px-0 d-flex align-items-center justify-content-between">
+      <a class="navbar-brand d-flex align-items-center gap-2 m-0 text-decoration-none" href="#profile">
+        <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger-subtle text-danger" style="width: 36px; height: 36px;">
+          <i class="bi bi-person-hearts"></i>
+        </span>
+        <span class="fw-semibold text-dark fs-6">อริสา มูลโชติ</span>
+      </a>
+
+      <button
+        class="btn btn-rose-outline py-1 px-2 d-inline-flex align-items-center gap-1"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mobileSidebarOffcanvas"
+        aria-controls="mobileSidebarOffcanvas"
+        aria-label="เปิดเมนูข้อมูลส่วนตัวและการนำทาง"
+      >
+        <i class="bi bi-list fs-5"></i>
+        <span class="small fw-medium">เมนู</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       Left Personal Profile & Navigation Sidebar (Desktop Fixed Left Column)
+       ======================================================================= -->
+  <aside class="profile-sidebar p-4 d-none d-lg-flex" aria-label="ข้อมูลส่วนตัวและเมนูนำทาง">
+    <div>
+      <!-- Profile Avatar & Core Identity -->
+      <div class="text-center mb-3">
+        <div class="avatar-ring mb-3">
+          <div class="avatar-inner">
+            <img
+              src="img(3).jpg"
+              alt="รูปโปรไฟล์ นางสาว อริสา มูลโชติ"
+              onerror="this.onerror=null; this.src='https://placehold.co/300x300/ffe4ec/c4235c?text=AM';"
+            />
+          </div>
+        </div>
+        <span class="section-badge mb-2">
+          <i class="bi bi-sparkles"></i> นักศึกษาระบบสารสนเทศ
+        </span>
+        <h1 class="h5 fw-bold mb-1 text-dark">นางสาว อริสา มูลโชติ</h1>
+        <p class="small text-muted-soft mb-0">Arisa Moonchot</p>
+      </div>
+
+      <!-- Required Personal Details Block -->
+      <div class="d-flex flex-column gap-2 mb-3">
+        <div class="info-pill-box" >
+          <div class="info-label"><i class="bi bi-person-vcard me-1 text-rose-accent"></i>ชื่อ - นามสกุล</div>
+          <div class="info-value">นางสาว อริสา มูลโชติ</div>
+        </div>
+
+        <div class="info-pill-box">
+          <div class="info-label"><i class="bi bi-calendar-heart me-1 text-rose-accent"></i>อายุ</div>
+          <div class="info-value">20 ปี</div>
+        </div>
+
+        <div class="info-pill-box">
+          <div class="info-label"><i class="bi bi-mortarboard me-1 text-rose-accent"></i>สถาบัน / คณะ / สาขาวิชา</div>
+          <div class="info-value">
+            มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน<br />
+            <span class="fw-medium text-rose-accent">คณะบริหารธุรกิจ</span><br />
+            <span class="fw-medium">สาขาวิชา ระบบสารสนเทศ</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vertical Navigation Links -->
+      <nav id="desktopSideNav" class="side-nav nav flex-column gap-1 mt-2" aria-label="สารบัญเรซูเม่">
+        <a class="nav-link active" href="#profile">
+          <i class="bi bi-person-lines-fill"></i>
+          <span>เกี่ยวกับฉัน (Profile)</span>
+        </a>
+        <a class="nav-link" href="#education">
+          <i class="bi bi-mortarboard-fill"></i>
+          <span>การศึกษา (Education)</span>
+        </a>
+        <a class="nav-link" href="#skills">
+          <i class="bi bi-cpu-fill"></i>
+          <span>ทักษะด้าน IS &amp; บริหารธุรกิจ</span>
+        </a>
+        <a class="nav-link" href="#projects">
+          <i class="bi bi-kanban-fill"></i>
+          <span>ผลงานและกิจกรรม</span>
+        </a>
+        <a class="nav-link" href="#contact">
+          <i class="bi bi-envelope-heart-fill"></i>
+          <span>ช่องทางการติดต่อ</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Sidebar Footer Action -->
+    <div class="pt-3 mt-3 border-top border-danger-subtle no-print">
+      <button
+        type="button"
+        class="btn btn-rose-primary w-100 d-flex align-items-center justify-content-center gap-2"
+        onclick="window.print()"
+      >
+        <i class="bi bi-printer"></i>
+        <span>พิมพ์ / บันทึกเป็น PDF</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- =======================================================================
+       Mobile Offcanvas Drawer (Mirrors Left Profile & Navigation on Mobile)
+       ======================================================================= -->
+  <div
+    class="offcanvas offcanvas-start offcanvas-pink d-lg-none"
+    tabindex="-1"
+    id="mobileSidebarOffcanvas"
+    aria-labelledby="mobileSidebarOffcanvasLabel"
+  >
+    <div class="offcanvas-header border-bottom border-danger-subtle">
+      <h5 class="offcanvas-title fw-bold text-dark" id="mobileSidebarOffcanvasLabel">
+        <i class="bi bi-person-heart text-rose-accent me-1"></i> ข้อมูลส่วนตัว &amp; เมนู
+      </h5>
+      <button
+        type="button"
+        class="btn-close"
+        data-bs-dismiss="offcanvas"
+        aria-label="ปิดเมนู"
+      ></button>
+    </div>
+
+    <div class="offcanvas-body d-flex flex-column justify-content-between">
+      <div>
+        <div class="text-center mb-3">
+          <div class="avatar-ring mb-2" style="width: 92px; height: 92px;">
+            <div class="avatar-inner">
+              <img
+                src="https://placehold.co/300x300/ffe4ec/c4235c?text=Arisa"
+                alt="รูปโปรไฟล์ นางสาว อริสา มูลโชติ"
+                onerror="this.onerror=null; this.src='https://placehold.co/300x300/ffe4ec/c4235c?text=AM';"
+              />
+            </div>
+          </div>
+          <div class="fw-bold text-dark">นางสาว อริสา มูลโชติ</div>
+          <div class="small text-muted-soft">อายุ 20 ปี • ระบบสารสนเทศ มทร.อีสาน</div>
+        </div>
+
+        <div class="d-flex flex-column gap-2 mb-3">
+          <div class="info-pill-box">
+            <div class="info-label">ชื่อ</div>
+            <div class="info-value">นางสาว อริสา มูลโชติ</div>
+          </div>
+          <div class="info-pill-box">
+            <div class="info-label">อายุ</div>
+            <div class="info-value">20 ปี</div>
+          </div>
+          <div class="info-pill-box">
+            <div class="info-label">การศึกษา</div>
+            <div class="info-value">
+              มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน<br />
+              คณะบริหารธุรกิจ สาขาวิชา ระบบสารสนเทศ
+            </div>
+          </div>
+        </div>
+
+        <nav class="side-nav nav flex-column gap-1" aria-label="เมนูนำทางบนมือถือ">
+          <a class="nav-link mobile-nav-link" href="#profile">
+            <i class="bi bi-person-lines-fill"></i> เกี่ยวกับฉัน (Profile)
+          </a>
+          <a class="nav-link mobile-nav-link" href="#education">
+            <i class="bi bi-mortarboard-fill"></i> การศึกษา (Education)
+          </a>
+          <a class="nav-link mobile-nav-link" href="#skills">
+            <i class="bi bi-cpu-fill"></i> ทักษะด้าน IS &amp; บริหารธุรกิจ
+          </a>
+          <a class="nav-link mobile-nav-link" href="#projects">
+            <i class="bi bi-kanban-fill"></i> ผลงานและกิจกรรม
+          </a>
+          <a class="nav-link mobile-nav-link" href="#contact">
+            <i class="bi bi-envelope-heart-fill"></i> ช่องทางการติดต่อ
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-3 mt-3 border-top border-danger-subtle no-print">
+        <button
+          type="button"
+          class="btn btn-rose-primary w-100 d-flex align-items-center justify-content-center gap-2"
+          onclick="window.print()"
+        >
+          <i class="bi bi-printer"></i> พิมพ์ / บันทึกเป็น PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       Main Resume Content Area (Right Side on Desktop, Full Width on Mobile)
+       ======================================================================= -->
+  <main class="main-content-wrapper py-4 px-3 px-sm-4 px-lg-5">
+    <div class="container-fluid px-0" style="max-width: 980px;">
+
+      <!-- Top Hero Banner -->
+      <section class="hero-rose-card p-4 p-md-5 mb-4 shadow-sm" aria-label="แนะนำตัวเบื้องต้น">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <span class="section-badge mb-3">
+              <i class="bi bi-flower1"></i> RESUME / ประวัติส่วนตัว
+            </span>
+            <h2 class="h3 h2-md fw-bold text-dark mb-2">
+              สวัสดีค่ะ ดิฉัน <span class="text-rose-accent">นางสาว อริสา มูลโชติ</span>
+            </h2>
+            <p class="text-muted-soft mb-3 lh-lg">
+              ปัจจุบันอายุ <strong>20 ปี</strong> กำลังศึกษาอยู่ที่
+              <strong>มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน คณะบริหารธุรกิจ สาขาวิชา ระบบสารสนเทศ</strong>
+              สนใจการประยุกต์ใช้เทคโนโลยีสารสนเทศ การจัดการข้อมูล และกระบวนการทางธุรกิจเพื่อสร้างโซลูชันที่ใช้งานได้จริงและเป็นมิตรต่อผู้ใช้งาน
+            </p>
+            <div class="d-flex flex-wrap gap-2 no-print">
+              <a href="#contact" class="btn btn-rose-primary d-inline-flex align-items-center gap-2">
+                <i class="bi bi-send-heart"></i> ติดต่อสอบถาม / ฝึกงาน
+              </a>
+              <a href="#projects" class="btn btn-rose-outline d-inline-flex align-items-center gap-2">
+                <i class="bi bi-folder2-open"></i> ดูผลงานและกิจกรรม
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="bg-white rounded-4 p-3 p-md-4 border border-danger-subtle shadow-sm">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="small fw-semibold text-rose-accent">จุดเด่นทางสายงาน</span>
+                <i class="bi bi-stars text-rose-accent"></i>
+              </div>
+              <ul class="list-unstyled mb-0 d-flex flex-column gap-2 small text-muted-soft">
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-rose-accent mt-1"></i>
+                  <span>เชื่อมโยงความเข้าใจด้านธุรกิจกับการออกแบบระบบสารสนเทศ</span>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-rose-accent mt-1"></i>
+                  <span>ทำงานเป็นระบบ มีความรับผิดชอบ และสื่อสารร่วมกับทีมได้ดี</span>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-rose-accent mt-1"></i>
+                  <span>พร้อมเรียนรู้เครื่องมือใหม่ ๆ และปรับตัวได้รวดเร็ว</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           Section 1: เกี่ยวกับฉัน (Profile)
+           ===================================================================== -->
+      <section id="profile" class="section-anchor resume-card p-4 p-md-5 mb-4">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+          <div>
+            <span class="section-badge mb-2"><i class="bi bi-person-heart"></i> 01 • PROFILE</span>
+            <h2 class="h4 section-heading mb-0">เกี่ยวกับฉัน</h2>
+          </div>
+          <span class="placeholder-badge">
+            <i class="bi bi-info-circle"></i> ข้อมูลเป้าหมายการฝึกงาน/ร่วมงานเป็นตัวอย่างที่ปรับแก้ได้
+          </span>
+        </div>
+
+        <p class="text-muted-soft lh-lg mb-3">
+          ดิฉัน นางสาว อริสา มูลโชติ (อายุ 20 ปี) นักศึกษาสาขาวิชา ระบบสารสนเทศ คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน มีความสนใจเป็นพิเศษด้านการวิเคราะห์ข้อมูลเบื้องต้น การจัดทำระบบฐานข้อมูล การออกแบบ UI/UX และการสนับสนุนการดำเนินงานทางธุรกิจด้วยเทคโนโลยีสารสนเทศ
+        </p>
+
+        <div class="row g-3 mt-1">
+          <div class="col-md-6">
+            <div class="p-3 rounded-4 h-100" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+              <div class="fw-semibold text-dark mb-1">
+                <i class="bi bi-bullseye text-rose-accent me-1"></i> เป้าหมายการเรียนรู้และฝึกงาน
+              </div>
+              <p class="small text-muted-soft mb-0 lh-base">
+                ต้องการฝึกประสบการณ์วิชาชีพในตำแหน่งที่เกี่ยวข้องกับ Business / Systems Analysis, Data &amp; Database Support หรือ Digital Business Operations เพื่อนำความรู้มาประยุกต์ใช้จริง
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-3 rounded-4 h-100" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+              <div class="fw-semibold text-dark mb-1">
+                <i class="bi bi-heart-fill text-rose-accent me-1"></i> บุคลิกภาพและการทำงาน
+              </div>
+              <p class="small text-muted-soft mb-0 lh-base">
+                ละเอียดรอบคอบ ตรงต่อเวลา มีใจบริการ ชอบจัดระเบียบข้อมูลให้ชัดเจน และทำงานร่วมกับผู้อื่นด้วยทัศนคติเชิงบวก
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           Section 2: การศึกษา (Education)
+           ===================================================================== -->
+      <section id="education" class="section-anchor resume-card p-4 p-md-5 mb-4">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+          <div>
+            <span class="section-badge mb-2"><i class="bi bi-mortarboard"></i> 02 • EDUCATION</span>
+            <h2 class="h4 section-heading mb-0">การศึกษา</h2>
+          </div>
+          <span class="placeholder-badge">
+            <i class="bi bi-pencil-square"></i> เกรดเฉลี่ยและมัธยมศึกษาตอนปลายเป็นข้อมูลตัวอย่าง
+          </span>
+        </div>
+
+        <div class="d-flex flex-column gap-4">
+          <!-- Primary Higher Education Entry -->
+          <div class="d-flex gap-3 p-3 p-md-4 rounded-4" style="background-color: var(--rose-50); border: 1px solid var(--rose-200);">
+            <div class="timeline-dot"></div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-1">
+                <div>
+                  <h3 class="h6 fw-bold text-dark mb-1">มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน</h3>
+                  <div class="text-rose-accent fw-semibold small">
+                    คณะบริหารธุรกิจ • สาขาวิชา ระบบสารสนเทศ (Information Systems)
+                  </div>
+                </div>
+                <span class="badge rounded-pill text-bg-light border border-danger-subtle text-dark fw-medium px-3 py-2">
+                  กำลังศึกษาอยู่ (อายุ 20 ปี)
+                </span>
+              </div>
+              <p class="small text-muted-soft mb-2 mt-2 lh-base">
+                ศึกษาเกี่ยวกับการวิเคราะห์และออกแบบระบบสารสนเทศ การจัดการฐานข้อมูล การพัฒนาเว็บและแอปพลิเคชันเบื้องต้น การจัดการโครงการสารสนเทศ และหลักการบริหารธุรกิจสมัยใหม่
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tag-pink">GPAX ตัวอย่าง: 3.45</span>
+                <span class="tag-pink">ระบบสารสนเทศเพื่อการจัดการ</span>
+                <span class="tag-pink">การวิเคราะห์กระบวนการธุรกิจ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- High School Placeholder Entry -->
+          <div class="d-flex gap-3 p-3 p-md-4 rounded-4 bg-white border" style="border-color: var(--border-soft) !important;">
+            <div class="timeline-dot" style="background-color: var(--rose-300); box-shadow: 0 0 0 4px var(--rose-50);"></div>
+            <div class="flex-grow-1">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-1">
+                <div>
+                  <h3 class="h6 fw-bold text-dark mb-1">โรงเรียนมัธยมศึกษาตอนปลาย (ตัวอย่าง — กรุณาแก้ไขชื่อโรงเรียน)</h3>
+                  <div class="text-muted-soft fw-medium small">
+                    แผนการเรียน วิทย์-คณิต / ศิลป์-คำนวณ (ตัวอย่าง)
+                  </div>
+                </div>
+                <span class="small text-muted-soft fw-medium">สำเร็จการศึกษา</span>
+              </div>
+              <p class="small text-muted-soft mb-0 mt-1">
+                มีส่วนร่วมในกิจกรรมชมรมและงานจิตอาสาของโรงเรียน ฝึกทักษะการทำงานกลุ่มและการนำเสนอหน้าชั้นเรียน
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           Section 3: ทักษะด้านระบบสารสนเทศและบริหารธุรกิจ (Skills)
+           ===================================================================== -->
+      <section id="skills" class="section-anchor resume-card p-4 p-md-5 mb-4">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+          <div>
+            <span class="section-badge mb-2"><i class="bi bi-cpu"></i> 03 • SKILLS</span>
+            <h2 class="h4 section-heading mb-0">ทักษะด้านระบบสารสนเทศและบริหารธุรกิจ</h2>
+          </div>
+          <span class="placeholder-badge">
+            <i class="bi bi-sliders"></i> ระดับความสามารถเป็นค่าประมาณเบื้องต้น
+          </span>
+        </div>
+
+        <div class="row g-4">
+          <!-- Information Systems & Tech Skills -->
+          <div class="col-lg-6">
+            <h3 class="h6 fw-bold text-dark mb-3">
+              <i class="bi bi-laptop text-rose-accent me-1"></i> ทักษะด้านระบบสารสนเทศและเทคโนโลยี
+            </h3>
+
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small fw-medium mb-1">
+                <span>การวิเคราะห์และออกแบบระบบ / Flowchart &amp; ERD</span>
+                <span class="text-rose-accent">82%</span>
+              </div>
+              <div class="progress progress-pink" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 82%;"></div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small fw-medium mb-1">
+                <span>ฐานข้อมูลและ SQL เบื้องต้น (Database Management)</span>
+                <span class="text-rose-accent">78%</span>
+              </div>
+              <div class="progress progress-pink" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 78%;"></div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <div class="d-flex justify-content-between small fw-medium mb-1">
+                <span>HTML / CSS / Bootstrap &amp; การออกแบบ UI เบื้องต้น</span>
+                <span class="text-rose-accent">80%</span>
+              </div>
+              <div class="progress progress-pink" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 80%;"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="d-flex justify-content-between small fw-medium mb-1">
+                <span>Microsoft Excel / Google Sheets &amp; การจัดทำรายงาน</span>
+                <span class="text-rose-accent">88%</span>
+              </div>
+              <div class="progress progress-pink" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business Administration & Soft Skills -->
+          <div class="col-lg-6">
+            <h3 class="h6 fw-bold text-dark mb-3">
+              <i class="bi bi-briefcase text-rose-accent me-1"></i> ทักษะด้านบริหารธุรกิจและการทำงานร่วมกัน
+            </h3>
+
+            <div class="d-flex flex-column gap-2 mb-3">
+              <div class="p-3 rounded-3" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+                <div class="fw-semibold small text-dark">การบริหารจัดการข้อมูลและกระบวนการทางธุรกิจ</div>
+                <div class="small text-muted-soft">เข้าใจความสัมพันธ์ระหว่างข้อมูล ลูกค้า การตลาด และต้นทุนการดำเนินงาน</div>
+              </div>
+              <div class="p-3 rounded-3" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+                <div class="fw-semibold small text-dark">การสื่อสาร การนำเสนอ และการประสานงานทีม</div>
+                <div class="small text-muted-soft">จัดทำสไลด์นำเสนอ วางแผนงานกลุ่ม และสรุปรายงานให้เข้าใจง่าย</div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tag-pink">Canva / Presentation</span>
+              <span class="tag-pink">Word &amp; PowerPoint</span>
+              <span class="tag-pink">Problem Solving</span>
+              <span class="tag-pink">Time Management</span>
+              <span class="tag-pink">ภาษาไทย (ดีมาก)</span>
+              <span class="tag-pink">ภาษาอังกฤษ (ระดับพื้นฐาน-สื่อสารได้)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           Section 4: ผลงานและกิจกรรม (Projects & Activities)
+           ===================================================================== -->
+      <section id="projects" class="section-anchor resume-card p-4 p-md-5 mb-4">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+          <div>
+            <span class="section-badge mb-2"><i class="bi bi-kanban"></i> 04 • PROJECTS &amp; ACTIVITIES</span>
+            <h2 class="h4 section-heading mb-0">ผลงานและกิจกรรม</h2>
+          </div>
+          <span class="placeholder-badge">
+            <i class="bi bi-lightbulb"></i> โครงงานและกิจกรรมเป็นตัวอย่างเพื่อประกอบการนำเสนอ
+          </span>
+        </div>
+
+        <div class="row g-3">
+          <!-- Project 1 -->
+          <div class="col-md-6">
+            <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="tag-pink"><i class="bi bi-database me-1"></i> โครงงานรายวิชา (ตัวอย่าง)</span>
+                  <small class="text-muted-soft">2568</small>
+                </div>
+                <h3 class="h6 fw-bold text-dark">ระบบจัดการข้อมูลสินค้าและยอดขายร้านค้าขนาดเล็ก</h3>
+                <p class="small text-muted-soft mb-3 lh-base">
+                  ออกแบบโครงสร้างฐานข้อมูล เอกสาร Flow การทำงาน และหน้าจอแสดงผลเบื้องต้น เพื่อช่วยให้ผู้ประกอบการติดตามสต็อกและสรุปยอดขายได้สะดวกขึ้น
+                </p>
+              </div>
+              <div class="small fw-medium text-rose-accent">
+                บทบาท: ผู้วิเคราะห์ระบบเบื้องต้น &amp; จัดทำเอกสารประกอบ
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-6">
+            <div class="p-4 rounded-4 h-100 d-flex flex-column justify-content-between" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+              <div>
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <span class="tag-pink"><i class="bi bi-bar-chart-line me-1"></i> งานกลุ่มบริหารธุรกิจ (ตัวอย่าง)</span>
+                  <small class="text-muted-soft">2568</small>
+                </div>
+                <h3 class="h6 fw-bold text-dark">การสำรวจพฤติกรรมการใช้บริการดิจิทัลของนักศึกษา</h3>
+                <p class="small text-muted-soft mb-3 lh-base">
+                  ร่วมออกแบบแบบสอบถาม รวบรวมข้อมูล วิเคราะห์กราฟสรุปผล และนำเสนอข้อเสนอแนะเชิงธุรกิจสำหรับการปรับปรุงบริการให้ตรงกลุ่มเป้าหมาย
+                </p>
+              </div>
+              <div class="small fw-medium text-rose-accent">
+                บทบาท: รวบรวมข้อมูล วิเคราะห์ผล &amp; นำเสนอผลงาน
+              </div>
+            </div>
+          </div>
+
+          <!-- Activity 3 -->
+          <div class="col-12">
+            <div class="p-3 p-md-4 rounded-4 bg-white border d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3" style="border-color: var(--border-soft) !important;">
+              <div class="d-flex align-items-start gap-3">
+                <div class="contact-icon-box">
+                  <i class="bi bi-people-fill"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold text-dark mb-1">กิจกรรมคณะบริหารธุรกิจและจิตอาสา มทร.อีสาน (ตัวอย่าง)</h3>
+                  <p class="small text-muted-soft mb-0">
+                    เข้าร่วมกิจกรรมรับน้อง กิจกรรมส่งเสริมการเรียนรู้ด้านดิจิทัล และกิจกรรมจิตอาสาของคณะ ฝึกการทำงานเป็นทีมและการช่วยเหลือส่วนรวม
+                  </p>
+                </div>
+              </div>
+              <span class="tag-pink align-self-start align-self-sm-center flex-shrink-0">กิจกรรมนักศึกษา</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           Section 5: ช่องทางการติดต่อ (Contact)
+           ===================================================================== -->
+      <section id="contact" class="section-anchor resume-card p-4 p-md-5 mb-4">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-4">
+          <div>
+            <span class="section-badge mb-2"><i class="bi bi-envelope-heart"></i> 05 • CONTACT</span>
+            <h2 class="h4 section-heading mb-0">ช่องทางการติดต่อ</h2>
+          </div>
+          <span class="placeholder-badge">
+            <i class="bi bi-telephone"></i> ข้อมูลการติดต่อด้านล่างเป็นตัวอย่างที่ปรับแก้ได้
+          </span>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-sm-6 col-lg-4">
+            <div class="contact-tile d-flex align-items-center gap-3">
+              <div class="contact-icon-box"><i class="bi bi-envelope-at"></i></div>
+              <div class="min-w-0">
+                <div class="small text-muted-soft">อีเมล (ตัวอย่าง)</div>
+                <div class="fw-semibold small text-dark text-truncate">arisa.moonchot@example.com</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="contact-tile d-flex align-items-center gap-3">
+              <div class="contact-icon-box"><i class="bi bi-phone"></i></div>
+              <div>
+                <div class="small text-muted-soft">เบอร์โทรศัพท์ (ตัวอย่าง)</div>
+                <div class="fw-semibold small text-dark">08x-xxx-xxxx</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-12 col-lg-4">
+            <div class="contact-tile d-flex align-items-center gap-3">
+              <div class="contact-icon-box"><i class="bi bi-geo-alt"></i></div>
+              <div>
+                <div class="small text-muted-soft">ที่ตั้งสถาบัน / พื้นที่</div>
+                <div class="fw-semibold small text-dark">มทร.อีสาน • นครราชสีมา</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Contact Message Box (No alert() used) -->
+        <div class="p-3 p-md-4 rounded-4 no-print" style="background-color: var(--rose-50); border: 1px solid var(--border-soft);">
+          <h3 class="h6 fw-bold text-dark mb-3">
+            <i class="bi bi-chat-heart text-rose-accent me-1"></i> ส่งข้อความถึง นางสาว อริสา มูลโชติ
+          </h3>
+
+          <form id="contactMessageForm" class="row g-3" novalidate>
+            <div class="col-md-6">
+              <label for="senderName" class="form-label small fw-medium text-dark">ชื่อผู้ติดต่อ</label>
+              <input
+                type="text"
+                class="form-control rounded-3 border-danger-subtle"
+                id="senderName"
+                placeholder="เช่น คุณสมชาย / ฝ่ายทรัพยากรบุคคล"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label for="senderEmail" class="form-label small fw-medium text-dark">อีเมลหรือช่องทางติดต่อกลับ</label>
+              <input
+                type="text"
+                class="form-control rounded-3 border-danger-subtle"
+                id="senderEmail"
+                placeholder="name@company.com หรือ Line ID"
+                required
+              />
+            </div>
+
+            <div class="col-12">
+              <label for="senderMessage" class="form-label small fw-medium text-dark">ข้อความ</label>
+              <textarea
+                class="form-control rounded-3 border-danger-subtle"
+                id="senderMessage"
+                rows="3"
+                placeholder="พิมพ์ข้อความ รายละเอียดการฝึกงาน หรือคำแนะนำ..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <button type="submit" class="btn btn-rose-primary d-inline-flex align-items-center gap-2">
+                <i class="bi bi-send"></i> ส่งข้อความ
+              </button>
+              <span class="small text-muted-soft">
+                ข้อมูลในหน้านี้จัดทำขึ้นเพื่อแสดงประวัติส่วนตัวและเรซูเม่
+              </span>
+            </div>
+          </form>
+
+          <!-- Feedback Alert Box -->
+          <div id="formFeedbackBox" class="alert d-none mt-3 mb-0 rounded-3" role="alert"></div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="text-center small text-muted-soft py-3">
+        © <span id="currentYear"></span> นางสาว อริสา มูลโชติ • สาขาวิชา ระบบสารสนเทศ คณะบริหารธุรกิจ มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน
+      </footer>
+    </div>
+  </main>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // Set current year in footer
+      const yearEl = document.getElementById("currentYear");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Close mobile offcanvas automatically when a navigation link is clicked
+      const offcanvasElement = document.getElementById("mobileSidebarOffcanvas");
+      const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener("click", function () {
+          if (offcanvasElement && window.bootstrap) {
+            const instance =
+              window.bootstrap.Offcanvas.getInstance(offcanvasElement) ||
+              new window.bootstrap.Offcanvas(offcanvasElement);
+            instance.hide();
+          }
+        });
+      });
+
+      // Handle contact form submission with a friendly in-page message box
+      const contactForm = document.getElementById("contactMessageForm");
+      const feedbackBox = document.getElementById("formFeedbackBox");
+
+      if (contactForm && feedbackBox) {
+        contactForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          const nameInput = document.getElementById("senderName");
+          const emailInput = document.getElementById("senderEmail");
+          const messageInput = document.getElementById("senderMessage");
+
+          const nameVal = nameInput ? nameInput.value.trim() : "";
+          const emailVal = emailInput ? emailInput.value.trim() : "";
+          const messageVal = messageInput ? messageInput.value.trim() : "";
+
+          feedbackBox.classList.remove("d-none", "alert-success", "alert-danger");
+
+          if (!nameVal || !emailVal || !messageVal) {
+            feedbackBox.classList.add("alert-danger");
+            feedbackBox.innerHTML =
+              '<i class="bi bi-exclamation-circle me-1"></i> กรุณากรอกข้อมูลให้ครบทั้งชื่อ ช่องทางติดต่อกลับ และข้อความค่ะ';
+            return;
+          }
+
+          feedbackBox.classList.add("alert-success");
+          feedbackBox.innerHTML =
+            '<i class="bi bi-check-circle-fill me-1"></i> บันทึกข้อความของ <strong>' +
+            escapeHtml(nameVal) +
+            "</strong> เรียบร้อยแล้วค่ะ (ตัวอย่างหน้าเว็บเรซูเม่ — หากต้องการรับข้อความจริงสามารถเชื่อมต่อระบบฟอร์มเพิ่มเติมได้)";
+
+          contactForm.reset();
+        });
+      }
+
+      // Helper to safely escape user input when rendering feedback
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+    })();
+  </script>
+</body>
+</html>
